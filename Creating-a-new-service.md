@@ -1,7 +1,6 @@
 ```java
 Vertx vertx = Vertx.vertx();
-ServiceDiscovery serviceDiscovery = ServiceDiscovery.create(vertx);
-DiscoverableService discoverableService = new DiscoverableService(serviceDiscovery);
+DiscoverableService discoverableService = new DiscoverableService(ServiceDiscovery.create(vertx));
 VertxServer server = new VertxServer(
     new ServiceOptions("myService", "my-service/", "0.1", discoverableService), 
     Router.router(vertx), 
