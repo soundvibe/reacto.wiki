@@ -4,4 +4,6 @@ Commands can be implemented and registered on one server node and called from an
 
 Commands and Events are fully immutable.
 
+[Getting started](https://github.com/soundvibe/reacto/wiki/Getting-Started)
+
 
