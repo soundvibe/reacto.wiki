@@ -1,4 +1,4 @@
-    Vertx = vertx = Vertx.vertx();
+    Vertx vertx = Vertx.vertx();
     DiscoverableService discoverableService = new DiscoverableService(ServiceDiscovery.create(vertx));
 
     discoverableService.execute(Command.create("makeDemo"))
