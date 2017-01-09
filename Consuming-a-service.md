@@ -1,7 +1,7 @@
 ```java
 Vertx vertx = Vertx.vertx();
-DiscoverableService discoverableService = new DiscoverableService(ServiceDiscovery.create(vertx));
+ServiceRegistry services = new ReactoServiceRegistry(ServiceDiscovery.create(vertx));
 
-discoverableService.execute(Command.create("makeDemo"))
+services.execute(Command.create("makeDemo"))
     .subscribe(event -> System.out.println(event.name));
 ```
