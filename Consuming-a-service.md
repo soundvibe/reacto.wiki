@@ -6,7 +6,7 @@ ServiceRegistry services = new ReactoServiceRegistry(ServiceDiscovery.create(ver
 services.execute(Command.create("makeDemo"))
     .subscribe(event -> System.out.println(event.name));
 ```
-## Consuming a service in type safe way
+## Consuming a service using your own command and event types in type safe way
 ```java
 Vertx vertx = Vertx.vertx();
 ServiceRegistry services = new ReactoServiceRegistry(
