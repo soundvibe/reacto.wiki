@@ -1,4 +1,4 @@
-## Consuming a service using provided dynamic types (Command and Event)
+## Consuming a service using provided default types (Command and Event)
 ```java
 Vertx vertx = Vertx.vertx();
 ServiceRegistry services = new ReactoServiceRegistry(ServiceDiscovery.create(vertx), new JacksonMapper(Json.mapper));
