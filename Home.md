@@ -5,6 +5,7 @@ Multiple commands can be implemented and registered on one server node and execu
 Commands and Events are fully immutable and type safe.
 
 [Introduction to reacto](https://github.com/soundvibe/reacto/wiki/Introduction)
+
 [Getting started](https://github.com/soundvibe/reacto/wiki/Getting-Started)
 
 
